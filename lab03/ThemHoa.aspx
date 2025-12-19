@@ -17,7 +17,7 @@
                 <td class="auto-style5">Tên hoa
 
                     <asp:RequiredFieldValidator ID="reftxtTenHoa" runat="server" ControlToValidate="txtTenHoa" Display="Dynamic" ErrorMessage="Vui lòng không để trống tên hoa" ForeColor="Red">*</asp:RequiredFieldValidator>
-
+                     
                 </td>
                 <td class="auto-style7">
                     <asp:TextBox ID="txtTenHoa" TextMode="SingleLine" runat="server" Style="width: 80%; text-align: left"></asp:TextBox>
